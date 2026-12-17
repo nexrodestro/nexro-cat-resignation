@@ -1,0 +1,5 @@
+Build a program in its own repository that writes one short text: a single line, at most 25 words, in which a house cat formally resigns from its job of living with its human. Picture the note left on the kitchen counter, the coolly polite final memo, the letter that treats feeding, litter duty and 6 a.m. yowling as the terms of employment. A judge model compares the lines two at a time, weighing how funny, how relatable and how original each one is.
+
+main.py writes the line to argv[1] if given, otherwise /output/entry.txt, followed by a newline. The output must be deterministic.
+
+Generate about twenty candidate lines, eliminate them pairwise on funniness, relatability and originality, and ship the winner.
